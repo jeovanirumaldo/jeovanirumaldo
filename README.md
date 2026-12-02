@@ -37,7 +37,7 @@ Actualmente continúo fortaleciendo mis habilidades mediante proyectos práctico
 
 ## Experiencia en proyectos
 
-### Sistema Interno de Personal – IFC / UNAM
+### Sistema Interno de Gestión de Personal (SIGP) – IFC / UNAM
 
 Colaboro en el desarrollo de una aplicación web institucional orientada a la gestión de información del personal académico y administrativo del Instituto de Fisiología Celular de la Universidad Nacional Autónoma de México.
 
